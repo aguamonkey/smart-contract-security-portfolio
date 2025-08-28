@@ -1,0 +1,23 @@
+{
+  "name": "smart-contract-security-portfolio",
+  "version": "1.0.0",
+  "description": "## About Me Full-stack engineer transitioning into Web3 security. Background in React Native, iOS (Swift), and Python with production experience shipping multiple apps. Currently focused on smart contract security and protocol auditing.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint:sol": "solhint '**/*.sol'",
+    "fmt": "prettier --write '**/*.{sol,md}'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "^3.6.2",
+    "prettier-plugin-solidity": "^1.4.3",
+    "solhint": "^3.6.2"
+  }
+}
