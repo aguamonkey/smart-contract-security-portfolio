@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+cache/
+out/
+artifacts/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+coverage/
+coverage.json
+
+# Foundry
+cache_forge/
+out_forge/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
