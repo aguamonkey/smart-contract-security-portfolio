@@ -1,6 +1,7 @@
 # Smart Contract Security Checklist
 
 ## Before Audit
+
 - [ ] All tests passing
 - [ ] 100% line coverage
 - [ ] Slither analysis clean
@@ -8,14 +9,17 @@
 - [ ] Documentation complete
 
 ## Common Vulnerabilities
+
 ### High Severity
+
 - [ ] Reentrancy attacks
 - [ ] Integer overflow/underflow (pre-0.8.0)
 - [ ] Unprotected selfdestruct
 - [ ] Delegatecall to untrusted contracts
 - [ ] Uninitialized storage pointers
 
-### Medium Severity  
+### Medium Severity
+
 - [ ] Front-running vulnerabilities
 - [ ] Timestamp dependence
 - [ ] Weak randomness
@@ -23,6 +27,7 @@
 - [ ] Unchecked return values
 
 ### Low Severity
+
 - [ ] Floating pragma
 - [ ] Outdated compiler
 - [ ] Missing events
@@ -30,6 +35,7 @@
 - [ ] Code style inconsistencies
 
 ## Best Practices
+
 - [ ] CEI (Checks-Effects-Interactions) pattern
 - [ ] Pull over push payments
 - [ ] Circuit breakers/pause functionality
@@ -39,6 +45,7 @@
 - [ ] Use established libraries (OpenZeppelin)
 
 ## Testing Requirements
+
 - [ ] Unit tests for all functions
 - [ ] Integration tests
 - [ ] Fuzzing campaigns
@@ -47,6 +54,7 @@
 - [ ] Stress testing
 
 ## Audit Preparation
+
 - [ ] Clean code comments
 - [ ] NatSpec documentation
 - [ ] Architectural diagrams

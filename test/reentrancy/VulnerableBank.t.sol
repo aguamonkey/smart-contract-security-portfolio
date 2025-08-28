@@ -9,7 +9,7 @@ contract VulnerableBankTest is Test {
     VulnerableBank bank;
     ReentrancyExploit expl;
     address attacker = address(0xBEEF);
-    address user     = address(0xCAFE);
+    address user = address(0xCAFE);
 
     function setUp() public {
         bank = new VulnerableBank();
