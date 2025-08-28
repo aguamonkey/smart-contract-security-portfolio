@@ -1,27 +1,28 @@
 // SPDX-License-Identifier: MIT
-pragma solidity ^0.8.0;
+pragma solidity ^0.8.20;
 
 /**
  * @title VulnerableBank
- * @notice Example of reentrancy vulnerability
- * @dev DO NOT USE IN PRODUCTION - Educational purposes only
+ * @notice Reentrancy-vulnerable pattern that works under Solidity 0.8+
+ * @dev DO NOT USE IN PRODUCTION
  */
 contract VulnerableBank {
     mapping(address => uint256) public balances;
 
-    function deposit() public payable {
+    function deposit() external payable {
         balances[msg.sender] += msg.value;
     }
 
-    // VULNERABLE: State change after external call
-    function withdraw(uint256 _amount) public {
-        require(balances[msg.sender] >= _amount, "Insufficient balance");
-        
-        // External call before state update (VULNERABLE)
-        (bool success, ) = msg.sender.call{value: _amount}("");
-        require(success, "Transfer failed");
-        
-        // State update after external call
-        balances[msg.sender] -= _amount;
+    // VULNERABLE: external call before zeroing out the balance
+    function withdrawAll() external {
+        uint256 bal = balances[msg.sender];
+        require(bal > 0, "Nothing to withdraw");
+
+        // External call first (vulnerable)
+        (bool ok, ) = msg.sender.call{value: bal}("");
+        require(ok, "Transfer failed");
+
+        // Effects after interactions (vulnerable)
+        balances[msg.sender] = 0;
     }
 }

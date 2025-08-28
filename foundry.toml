@@ -1,0 +1,7 @@
+[profile.default]
+solc_version = "0.8.25"
+evm_version  = "cancun"
+src          = "."
+test         = "test"
+libs         = ["lib"]
+remappings   = ["forge-std/=lib/forge-std/src/"]
