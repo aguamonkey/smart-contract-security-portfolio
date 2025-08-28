@@ -1,4 +1,5 @@
 # Audit Methodology
+
 - Threat modeling (actors, assets, trust boundaries)
 - Manual review (invariants, authorization, accounting & rounding, external calls)
 - Tooling: Foundry fuzz/invariants, Slither, Echidna/Mythril (as needed)
